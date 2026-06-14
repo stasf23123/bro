@@ -4,3 +4,5 @@ def celsius_to_kelvin(c):
     return c + 273.15
 def gahrenheit_to_celsius(f):
     return (f - 32) * 5 / 9
+def plus_mud (a, b):
+    return a + b
