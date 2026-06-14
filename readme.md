@@ -1,1 +1,1 @@
-this project about temperature
+this project is about temperature
